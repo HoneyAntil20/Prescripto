@@ -20,7 +20,7 @@ Prescripto is a full-stack web application that enables patients to book appoint
 ## Installation
 1. Clone the repository:
    ```sh
-   git clone https://github.com/yourusername/prescripto.git
+   git clone https://github.com/HoneyAntil20/prescripto.git
    ```
 2. Navigate to the project directory:
    ```sh
@@ -37,7 +37,7 @@ Prescripto is a full-stack web application that enables patients to book appoint
    ```
 5. Start the frontend server:
    ```sh
-   cd frontend && npm start
+   cd frontend && npm run dev
    
    ```
 

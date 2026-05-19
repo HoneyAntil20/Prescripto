@@ -1,5 +1,15 @@
 {
+  "name": "prescripto-root",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "backend": "npm run server --prefix backend",
+    "frontend": "npm run dev --prefix frontend",
+    "admin": "npm run dev --prefix admin",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\" \"npm run admin\""
+  },
   "devDependencies": {
+    "concurrently": "^8.2.2",
     "gh-pages": "^6.3.0"
   }
 }
